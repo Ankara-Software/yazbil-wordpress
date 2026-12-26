@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Saved. Your assistant is on your site."
+msgstr "Kaydedildi. Asistan sitenizde."
+
+msgid "Saved. The assistant is not shown on your site."
+msgstr "Kaydedildi. Asistan sitenizde gösterilmiyor."
+
+msgid "No assistant code was found in the text. Copy the whole code from Yazbil and paste it again."
+msgstr "Metinde asistan kodu bulunamadı. Kodun tamamını Yazbil'den kopyalayıp yeniden yapıştırın."
+
+msgid "Yazbil does not know this assistant, or it is switched off there. Check the code in your Yazbil account."
+msgstr "Bu asistan Yazbil'de bulunamadı ya da orada kapalı. Kodu Yazbil hesabınızdan kontrol edin."
+
+msgid "Saved, but the assistant will not open yet. Add this address to the allowed sites in your Yazbil account: %s"
+msgstr "Kaydedildi, ancak asistan henüz açılmaz. Yazbil hesabınızda izinli sitelere şu adresi ekleyin: %s"
+
+msgid "Saved, but Yazbil could not be reached to check the code. Open your site and try the chat button."
+msgstr "Kaydedildi, ancak kodu kontrol etmek için Yazbil'e ulaşılamadı. Sitenizi açıp sohbet düğmesini deneyin."
+
+msgid "You are not allowed to change this setting."
+msgstr "Bu ayarı değiştirme yetkiniz yok."
+
+msgid "Yazbil Site Assistant"
+msgstr "Yazbil Site Asistanı"
+
+msgid "Yazbil Assistant"
+msgstr "Yazbil Asistanı"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "You need an assistant code from Yazbil. While creating the assistant, enter this address as the allowed site:"
+msgstr "Yazbil'den bir asistan kodu almanız gerekir. Asistanı oluştururken izinli site olarak şu adresi yazın:"
+
+msgid "Create an assistant on Yazbil"
+msgstr "Yazbil'de asistan oluştur"
+
+msgid "Assistant code"
+msgstr "Asistan kodu"
+
+msgid "Paste the code Yazbil gave you, or only the part that starts with chn_."
+msgstr "Yazbil'in verdiği kodu ya da yalnızca chn_ ile başlayan kısmı yapıştırın."
+
+msgid "Visibility"
+msgstr "Görünürlük"
+
+msgid "Show the assistant on my site"
+msgstr "Asistanı sitemde göster"
+
+msgid "When this is on, visitors' browsers load the chat from yazbil.com. What a visitor writes is sent to Yazbil and to its model provider abroad to produce an answer."
+msgstr "Açık olduğunda ziyaretçilerin tarayıcısı sohbeti yazbil.com'dan yükler. Ziyaretçinin yazdıkları, yanıt üretmek için Yazbil'e ve yurt dışındaki model sağlayıcısına iletilir."
+
+msgid "Privacy"
+msgstr "Gizlilik"
+
+msgid "Save"
+msgstr "Kaydet"
